@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signup Page</title>
+<link rel="stylesheet" href="style.css"></head>
+
+<body>
+  
+  <div class="signup-container">
+    <h2>Signup Form</h2>
+
+    <form id="signupForm">
+      <input type="text" id="fullname" placeholder="Enter Full Name">
+      <input type="text" id="lastname" placeholder="Enter Last Name">
+      <input type="email" id="email" placeholder="Enter Email">
+      <input type="text" id="username" placeholder="Enter Username">
+      <input type="date" id="dob">
+      <input type="text" id="phone" placeholder="Enter Phone Number">
+
+      <select id="gender">
+        <option value="">Select Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <textarea id="address" placeholder="Enter Address"></textarea>+
+
+      <input type="password" id="password" placeholder="Enter Password">
+
+      <button type="submit">Signup</button>
+      <p id="message"></p>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
