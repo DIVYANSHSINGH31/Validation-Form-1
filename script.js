@@ -105,6 +105,7 @@ document.getElementById("signupForm").addEventListener("submit", function (e) {
 
 // Adding onfocus to email input field
 
+
 document.getElementById("email").addEventListener("focus", function () {
   let message = document.getElementById("message");
   message.style.color = "blue"; // Optional: You can change the color when the input is focused
