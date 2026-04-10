@@ -113,7 +113,7 @@ document.getElementById("email").addEventListener("focus", function () {
 });
 
 // Adding onfocus to full name input field
-document.getElementById("full name").addEventListener("focus", function () {
+document.getElementById("fullname").addEventListener("focus", function () {
   let message = document.getElementById("message");
   message.style.color = "green"; // Optional: Change the color when this input is focused
   message.innerText = "Please enter your full name.";
